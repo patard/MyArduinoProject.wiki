@@ -5,4 +5,5 @@ Welcome to the ProjLearnGitHub wiki!
 ### capitre lvl3
 blablablala 
 lsldfsldf
+lien vers [hum](https://github.com/patard/ProjLearnGitHub/wiki/newPage)
 
