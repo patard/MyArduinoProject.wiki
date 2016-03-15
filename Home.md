@@ -6,4 +6,5 @@ Welcome to the ProjLearnGitHub wiki!
 blablablala 
 lsldfsldf
 lien vers [hum](https://github.com/patard/ProjLearnGitHub/wiki/newPage)
+[newPage](newPage)
 
